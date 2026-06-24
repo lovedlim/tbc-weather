@@ -1,0 +1,22 @@
+{
+  "name": "tbc-weather-remotion",
+  "version": "1.0.0",
+  "description": "기상청 날씨 카드 Remotion 영상",
+  "private": true,
+  "scripts": {
+    "studio": "npx remotion studio src/index.ts",
+    "render": "npx remotion render src/index.ts WeatherCard out/weather.mp4",
+    "render:hd": "npx remotion render src/index.ts WeatherCard out/weather_hd.mp4 --width=1920 --height=1080"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.290",
+    "remotion": "4.0.290",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.20",
+    "@types/react-dom": "18.3.5",
+    "typescript": "5.8.3"
+  }
+}

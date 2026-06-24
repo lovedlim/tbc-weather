@@ -1,0 +1,14 @@
+{
+  "name": "tbc-weather-card",
+  "version": "1.0.0",
+  "description": "기상청 단기예보를 요일 카드로 보여주고 MP4로 내보내는 1페이지 웹앱",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "mp4-muxer": "^5.1.5"
+  }
+}
